@@ -4,8 +4,6 @@ Software Engineer based in **Dublin, Ireland** 🇮🇪 — currently at **Vectr
 
 I specialize in front-end web development with **JavaScript, TypeScript, React, and Ember.js**, with full-stack experience using Ruby on Rails and Python.
 
----
-
 ## 🛠 Tech Stack
 
 ![JavaScript](https://img.shields.io/badge/-JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
